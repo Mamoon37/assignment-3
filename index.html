@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safar Tours - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Safar Tours</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="planner.html">Planner</a>
+    <a href="registration.html">Booking Request</a>
+  </nav>
+</header>
+<main>
+  <section>
+    <h2>Welcome</h2>
+    <p>Safar Tours offers tours across Pakistan. Use the planner to pick tours and add-ons, get an instant quotation, check it against your budget, then send a booking request.</p>
+    <!-- Inline event handler (only used for this action) -->
+    <button onclick="alert('Welcome to Safar Tours! Start with the Planner.')">Say welcome</button>
+  </section>
+  <section>
+    <h2>Catalogue Summary</h2>
+    <ul>
+      <li>Available records: <strong id="count"></strong></li>
+      <li>Lowest price: PKR <strong id="lowest"></strong></li>
+      <li>Highest price: PKR <strong id="highest"></strong></li>
+    </ul>
+  </section>
+  <section class="notice">
+    <p><strong>Note:</strong> The planner needs JavaScript. If scripting is unavailable in your browser, please contact Safar Tours at info@safartours.example or 042-1234567.</p>
+  </section>
+</main>
+<footer><small>Mamoon Hafeez - Roll No. 265 - Web Technologies Assignment 3</small></footer>
+<script src="data.js"></script>
+<script>
+  // Embedded JavaScript: summary calculated from data.js
+  const prices = catalogue.map(item => item.price);
+  document.getElementById("count").textContent = catalogue.length;
+  document.getElementById("lowest").textContent = Math.min(...prices).toFixed(2);
+  document.getElementById("highest").textContent = Math.max(...prices).toFixed(2);
+</script>
+</body>
+</html>

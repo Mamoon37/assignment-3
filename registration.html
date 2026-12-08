@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safar Tours - Booking Request</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Safar Tours</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="planner.html">Planner</a>
+    <a href="registration.html">Booking Request</a>
+  </nav>
+</header>
+<main>
+  <section>
+    <h2>Booking Request</h2>
+    <form id="bookingForm" novalidate>
+      <fieldset>
+        <legend>Traveller details</legend>
+        <label for="fullName">Full name</label>
+        <input type="text" id="fullName" name="fullName">
+        <span class="field-error" id="fullNameError"></span>
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <span class="field-error" id="emailError"></span>
+        <label for="age">Age (16-65)</label>
+        <input type="number" id="age" name="age">
+        <span class="field-error" id="ageError"></span>
+        <label for="travelDate">Preferred date</label>
+        <input type="date" id="travelDate" name="travelDate">
+        <span class="field-error" id="travelDateError"></span>
+      </fieldset>
+      <fieldset>
+        <legend>Trip details</legend>
+        <label for="destination">Destination</label>
+        <select id="destination" name="destination">
+          <option value="">-- Select destination --</option>
+          <option>Hunza Valley</option>
+          <option>Swat &amp; Kalam</option>
+          <option>Skardu</option>
+          <option>Lahore</option>
+          <option>Karachi</option>
+          <option>Islamabad</option>
+        </select>
+        <span class="field-error" id="destinationError"></span>
+      </fieldset>
+      <fieldset>
+        <legend>Room type</legend>
+        <label class="inline"><input type="radio" name="room" value="Shared" checked> Shared</label>
+        <label class="inline"><input type="radio" name="room" value="Private"> Private</label>
+      </fieldset>
+      <fieldset>
+        <legend>Extras (choose at least one)</legend>
+        <label class="inline"><input type="checkbox" name="extras" value="Meals"> Meals</label>
+        <label class="inline"><input type="checkbox" name="extras" value="Airport pick-up"> Airport pick-up</label>
+        <label class="inline"><input type="checkbox" name="extras" value="Travel insurance"> Travel insurance</label>
+        <span class="field-error" id="extrasError"></span>
+      </fieldset>
+      <label for="comments">Comments</label>
+      <textarea id="comments" name="comments" rows="4"></textarea>
+      <small id="count">0 / 200</small>
+      <span class="field-error" id="commentsError"></span>
+      <button type="submit">Submit</button>
+      <button type="reset" class="danger">Reset</button>
+    </form>
+  </section>
+  <section id="summary" hidden>
+    <h2>Request Summary</h2>
+    <ul id="summaryList"></ul>
+  </section>
+</main>
+<footer><small>Mamoon Hafeez - Roll No. 265</small></footer>
+<script src="data.js"></script>
+<script src="registration.js"></script>
+</body>
+</html>

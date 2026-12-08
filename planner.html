@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safar Tours - Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Safar Tours</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="planner.html">Planner</a>
+    <a href="registration.html">Booking Request</a>
+  </nav>
+</header>
+<main>
+  <p id="message" role="status"></p>
+  <section id="catalogue">
+    <h2>Catalogue</h2>
+    <label for="search">Search by name</label>
+    <input type="text" id="search" placeholder="e.g. hunza">
+    <label for="categoryFilter">Category</label>
+    <select id="categoryFilter">
+      <option value="all">All categories</option>
+      <option>Northern Tours</option>
+      <option>City Tours</option>
+      <option>Add-ons</option>
+    </select>
+    <button id="resetFilters" type="button">Show full list</button>
+    <p id="noResults" class="warn" hidden>No items match your search.</p>
+    <div class="table-wrap">
+      <table id="catalogueTable">
+        <thead><tr><th>Name</th><th>Category</th><th>Price</th><th>Max qty</th><th>Description</th><th>Add</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+  <div class="grid">
+    <section id="planSection">
+      <h2>Your Plan</h2>
+      <div class="table-wrap">
+        <table id="planTable">
+          <thead><tr><th>Item</th><th>Qty</th><th>Cost (PKR)</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <button id="clearPlan" class="danger" type="button">Clear plan</button>
+    </section>
+    <section id="quotation">
+      <h2>Quotation</h2>
+      <p>Distinct items: <span id="distinct">0</span></p>
+      <p>Subtotal: PKR <span id="subtotal">0.00</span></p>
+      <p>Discount: PKR <span id="discount">0.00</span></p>
+      <p>Service charge: PKR <span id="service">0.00</span></p>
+      <p><strong>Final total: PKR <span id="total">0.00</span></strong></p>
+      <h3>Budget check</h3>
+      <label for="budget">Your budget (PKR)</label>
+      <input type="text" id="budget" inputmode="decimal">
+      <button id="checkBudget" type="button">Check budget</button>
+      <p id="budgetResult"></p>
+    </section>
+  </div>
+</main>
+<footer><small>Mamoon Hafeez - Roll No. 265</small></footer>
+<script src="data.js"></script>
+<script src="planner.js"></script>
+</body>
+</html>
